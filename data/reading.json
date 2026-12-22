@@ -1,0 +1,396 @@
+{
+ "passages": [
+  {
+   "n": 1,
+   "title": "The Problem with Date Labels",
+   "sub": "",
+   "paras": [
+    {
+     "l": "A",
+     "t": "Walk into any supermarket and almost every product carries a date. Milk, bread, yoghurt and bags of salad all tell shoppers how long they can be kept. These labels were introduced to protect customers, but in recent years they have been blamed for one of the biggest environmental problems linked to food: waste."
+    },
+    {
+     "l": "B",
+     "t": "Date labels on food are a fairly recent invention. In Britain, the department store Marks & Spencer started printing dates on some of its products in the early 1970s. Before that, shop staff used secret codes to know when goods should be taken off the shelves, while customers had to rely on their eyes and noses to decide whether food was still good. Shoppers welcomed the new information, and within a few years most other supermarkets had followed."
+    },
+    {
+     "l": "C",
+     "t": "Today two main kinds of label are used in many countries. A ‘use by’ date appears on foods such as fresh meat and fish, which can make people ill if they are eaten too late. These dates are about safety, and they should always be followed. A ‘best before’ date, on the other hand, is about quality. After this date, biscuits may be less crisp and bread may be a little dry, but the food is normally still safe to eat. The problem is that many shoppers do not understand the difference. Surveys have found that large numbers of people throw food away on the day its ‘best before’ date is reached, even if it looks and smells perfectly fine."
+    },
+    {
+     "l": "D",
+     "t": "The amount of food lost in this way is enormous. Experts estimate that around a third of all the food produced in the world is never eaten. In the United Kingdom alone, households throw away millions of tonnes of food that could have been eaten every year. In wealthy countries, a large part of this waste happens not on farms or in factories but in people’s homes. When food ends up in the bin, the water, energy and land that were used to produce it are wasted too. As it rots, it also releases gases that add to climate change."
+    },
+    {
+     "l": "E",
+     "t": "Supermarkets and governments have begun to respond. In 2022, several large British supermarkets removed ‘best before’ dates from many kinds of fresh fruit and vegetables, so that customers could decide for themselves whether an apple or a potato was still good. One chain also replaced the ‘use by’ date on its milk with a ‘best before’ date and asked customers to smell the milk before pouring it away. Meanwhile, mobile phone apps now allow shops, cafés and restaurants to sell food that is close to its date at a much lower price instead of throwing it away. One of the best known, Too Good To Go, was started in Denmark in 2016 and now has millions of users across Europe and North America."
+    },
+    {
+     "l": "F",
+     "t": "Not everyone believes that labels are the main problem, however. Some researchers point out that people waste food for many reasons: they buy more than they need, they forget what is in the fridge, or they cook meals that are too large. Removing dates, they argue, will make little difference unless shoppers change these habits as well. Others worry that, without clear dates, some people may eat food that has gone bad and become ill. Most experts agree, though, that clearer information is at least part of the answer. As one campaigner puts it, ‘A date on a packet should be a guide, not an order.’"
+    }
+   ],
+   "groups": [
+    {
+     "type": "summary",
+     "from": 1,
+     "to": 6,
+     "head": "Questions 1–6",
+     "instr": [
+      "Complete the summary below.",
+      "Choose **ONE WORD ONLY** from the passage for each answer."
+     ],
+     "title": "Two types of date label",
+     "text": "A ‘use by’ date is printed on products like fresh meat and [[1]], because eating them too late may make people [[2]]. These dates are connected with [[3]]. A ‘best before’ date, however, is about [[4]]; after this date, biscuits may not be as [[5]] as before, but the food can usually still be eaten. Unfortunately, many people throw food away even when it looks and [[6]] fine."
+    },
+    {
+     "type": "tfng",
+     "from": 7,
+     "to": 13,
+     "head": "Questions 7–13",
+     "instr": [
+      "Do the following statements agree with the information given in Reading Passage 1?"
+     ],
+     "legend": [
+      [
+       "TRUE",
+       "if the statement agrees with the information"
+      ],
+      [
+       "FALSE",
+       "if the statement contradicts the information"
+      ],
+      [
+       "NOT GIVEN",
+       "if there is no information on this"
+      ]
+     ],
+     "items": [
+      {
+       "n": 7,
+       "t": "Before date labels appeared, British shoppers were able to read the system that shops used to track products."
+      },
+      {
+       "n": 8,
+       "t": "No food business anywhere had printed dates on its goods before Marks & Spencer did."
+      },
+      {
+       "n": 9,
+       "t": "In wealthy nations, farms are responsible for most of the food that is thrown away."
+      },
+      {
+       "n": 10,
+       "t": "Discarded food contributes to global warming."
+      },
+      {
+       "n": 11,
+       "t": "Shoppers objected to the decision to stop printing dates on fresh produce."
+      },
+      {
+       "n": 12,
+       "t": "The company behind Too Good To Go was founded in a Scandinavian country."
+      },
+      {
+       "n": 13,
+       "t": "There is complete agreement among experts that getting rid of dates would cut waste dramatically."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Bicycles for Everyone",
+   "sub": "",
+   "paras": [
+    {
+     "l": "A",
+     "t": "In many cities around the world, it is now possible to pick up a bicycle on one street corner, ride it across town and leave it on another. Users usually pay a small fee, and the bikes are shared by thousands of people every day. These bike-sharing schemes have become a familiar part of city life, but the idea took a surprisingly long time to succeed."
+    },
+    {
+     "l": "B",
+     "t": "The first attempt was made in Amsterdam in 1965. A group of young activists painted fifty bicycles white and left them unlocked around the city for anyone to use free of charge. They hoped that the bikes would reduce traffic and pollution in the city centre. The experiment failed almost at once. The police took many of the bicycles away, saying that leaving them unlocked encouraged theft, and most of the others were stolen or ended up in the canals within weeks."
+    },
+    {
+     "l": "C",
+     "t": "Thirty years later, Copenhagen tried a different approach. In 1995, the city placed around a thousand specially designed bicycles at stands across the centre. To release one, users put a coin into a lock, rather like taking a trolley at a supermarket, and they got the coin back when they returned the bike. The bicycles were heavy and unusual-looking so that nobody would want to keep them. Even so, many disappeared, because there was no way of knowing who had taken them."
+    },
+    {
+     "l": "D",
+     "t": "The answer to this problem was technology. In 1998, the French city of Rennes introduced a scheme in which every bicycle was rented with an electronic card, so each journey was linked to a registered user. The real breakthrough came in 2007, when Paris launched Vélib’, with more than 7,000 bicycles at hundreds of docking stations. Because users had to give their details and leave a deposit, theft became much less common, and within a few years similar schemes had appeared in London, New York and many other cities."
+    },
+    {
+     "l": "E",
+     "t": "Using one of these systems is fairly simple. A new user first registers, either online or at a machine at one of the docking stations, and pays a deposit with a bank card. To take a bike, they enter a code or touch their card on the dock, which then releases the bicycle. In most cities, the first thirty minutes of each journey are free, so that people make many short trips rather than keeping a bike all day. At the end of the trip, the rider pushes the bike into any empty dock, and a green light shows that it has been returned correctly."
+    },
+    {
+     "l": "F",
+     "t": "Around 2016, a new kind of scheme appeared in China. These ‘dockless’ bikes could be found and unlocked with a smartphone app and then left almost anywhere. Companies competed fiercely, and millions of brightly coloured bicycles were put on the streets in less than two years. Soon, however, pavements were blocked by badly parked bikes, and in some cities thousands of unwanted bicycles were piled up in huge ‘bicycle graveyards’. Several of the companies later went out of business."
+    },
+    {
+     "l": "G",
+     "t": "Despite these difficulties, supporters say that shared bicycles bring real benefits. They give people a cheap way to make short journeys, they can help to reduce the number of cars on the road, and they encourage people who do not own a bike to try cycling. Many cities now offer electric bikes at their docks and limit the number of dockless bikes that each company may put on the streets. The idea that began with fifty white bicycles has, in the end, travelled a very long way."
+    }
+   ],
+   "groups": [
+    {
+     "type": "box",
+     "from": 14,
+     "to": 19,
+     "head": "Questions 14–19",
+     "instr": [
+      "Reading Passage 2 has seven paragraphs, **A–G**.",
+      "Choose the correct heading for paragraphs **B–G** from the list of headings below.",
+      "**Example:** Paragraph A, answer **vi**."
+     ],
+     "boxTitle": "List of Headings",
+     "options": {
+      "i": "A system that grew too fast",
+      "ii": "Knowing who has each bicycle",
+      "iii": "The high cost of building docking stations",
+      "iv": "A free scheme that soon failed",
+      "v": "What users need to do",
+      "vi": "A common sight in modern cities",
+      "vii": "A small payment that did not stop theft",
+      "viii": "Benefits and new controls",
+      "ix": "Why cycling is good for your health"
+     },
+     "items": [
+      {
+       "n": 14,
+       "t": "Paragraph B"
+      },
+      {
+       "n": 15,
+       "t": "Paragraph C"
+      },
+      {
+       "n": 16,
+       "t": "Paragraph D"
+      },
+      {
+       "n": 17,
+       "t": "Paragraph E"
+      },
+      {
+       "n": 18,
+       "t": "Paragraph F"
+      },
+      {
+       "n": 19,
+       "t": "Paragraph G"
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "from": 20,
+     "to": 24,
+     "head": "Questions 20–24",
+     "instr": [
+      "Complete the flow-chart below.",
+      "Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the passage for each answer."
+     ],
+     "title": "Using a docking-station bike",
+     "steps": [
+      "Sign up online or by using a [[20]] at a docking station.",
+      "Leave a deposit, paid for with a [[21]].",
+      "Key in a number or hold your card against the [[22]]; the bike is then freed.",
+      "Make your trip – you pay nothing for the first [[23]].",
+      "Put the bike into any free dock and wait for a [[24]] to confirm it is back."
+     ]
+    },
+    {
+     "type": "multi",
+     "from": 25,
+     "to": 26,
+     "head": "Questions 25–26",
+     "instr": [
+      "Choose **TWO** letters, **A–E**."
+     ],
+     "prompt": "Which TWO problems with dockless bikes are mentioned in the passage?",
+     "options": {
+      "A": "Bicycles made it difficult for people to walk along the street.",
+      "B": "Riders were often injured in accidents.",
+      "C": "Large numbers of bikes were left in piles.",
+      "D": "The bikes cost too much to rent.",
+      "E": "The smartphone apps often stopped working."
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Switching Off the News",
+   "sub": "",
+   "paras": [
+    {
+     "l": "",
+     "t": "Not long ago, keeping up with the news meant reading a newspaper in the morning or watching a programme in the evening. Today, news follows us everywhere. Headlines appear on our phones as soon as we wake up, social media is full of reports and comments, and many people check for updates dozens of times a day. It might seem that such constant access would produce the best-informed public in history. Yet a growing number of people are choosing to do the opposite: they are deliberately avoiding the news."
+    },
+    {
+     "l": "",
+     "t": "Surveys in many countries suggest that this ‘news avoidance’ is now common. Large numbers of people say they sometimes or often try to stay away from the news, and the main reason they give is not a lack of time but the effect the news has on their mood. According to the media psychologist Dr Helen Marsh, this is hardly surprising. Her research shows that people who follow negative stories closely, especially reports about wars, disasters and crime, are more likely to say they feel anxious. ‘The problem,’ she says, ‘is not the information itself but the sense that nothing can be done about it.’"
+    },
+    {
+     "l": "",
+     "t": "Part of the difficulty lies in the way news is produced. Editors have always known that dramatic and frightening stories attract more attention than positive ones. Online, where every click can be counted, this tendency has become stronger. Professor Daniel Okafor, who worked as a television reporter for twenty years before becoming a university lecturer, argues that news organisations are not simply reporting the world but competing for our attention. In his view, headlines are often written to produce strong emotions, because anger and fear keep people reading. He does not believe, however, that journalists set out to mislead their audiences."
+    },
+    {
+     "l": "",
+     "t": "Some news organisations have responded by changing their approach. A movement known as ‘solutions journalism’ encourages reporters to cover not only problems but also the ways in which people are trying to solve them. A story about rising unemployment, for example, might also describe a town where a new training programme has helped people find work. Dr Anna Berger, who has studied audiences in several European countries, found that readers spent more time on such articles and were more willing to share them. She warns, though, that this kind of reporting must not turn into simple ‘good news’, which readers quickly recognise as public relations."
+    },
+    {
+     "l": "",
+     "t": "Should we, then, all switch off? I am not convinced. It is true that following every update can be harmful, and nobody needs to read about a disaster on the other side of the world at two o’clock in the morning. But avoiding news altogether has costs too. People who know little about what is happening around them are less likely to vote, to take part in local decisions, or to recognise false information when they see it. A society in which only a small group pays attention to the news is not a healthy one."
+    },
+    {
+     "l": "",
+     "t": "The answer, I believe, lies somewhere in between. Rather than refreshing a news feed all day, we could choose one or two trusted sources and check them at fixed times. Turning off notifications on our phones is a simple first step. Marsh also suggests that, after reading a worrying story, people should ask themselves whether there is anything they can do in response, even something small, such as giving money or writing to a local politician. Taking action, she believes, is the best cure for the feeling of helplessness that bad news can bring. Being informed and staying calm are not opposites; with a little care, we can manage both."
+    }
+   ],
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 27,
+     "to": 30,
+     "head": "Questions 27–30",
+     "instr": [
+      "Choose the correct letter, **A**, **B**, **C** or **D**."
+     ],
+     "items": [
+      {
+       "n": 27,
+       "q": "What point does the writer make in the first paragraph?",
+       "options": {
+        "A": "People read newspapers less often than they did in the past.",
+        "B": "Easier access to news has not made everyone want to follow it.",
+        "C": "Most people now get their news from social media.",
+        "D": "The public today is better informed than ever before."
+       }
+      },
+      {
+       "n": 28,
+       "q": "According to the second paragraph, why do most people avoid the news?",
+       "options": {
+        "A": "They are too busy to follow it.",
+        "B": "They do not trust journalists.",
+        "C": "It makes them feel worse.",
+        "D": "It is too difficult to understand."
+       }
+      },
+      {
+       "n": 29,
+       "q": "What does the writer say about online news in the third paragraph?",
+       "options": {
+        "A": "It makes it easier to see which stories people respond to.",
+        "B": "It is less dramatic than news on television.",
+        "C": "It contains more mistakes than printed news.",
+        "D": "It is mainly written by former television reporters."
+       }
+      },
+      {
+       "n": 30,
+       "q": "What is the writer’s main conclusion?",
+       "options": {
+        "A": "People should stop reading the news completely.",
+        "B": "News organisations should only publish positive stories.",
+        "C": "Local news is more important than international news.",
+        "D": "It is possible to stay informed without becoming anxious."
+       }
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "from": 31,
+     "to": 35,
+     "head": "Questions 31–35",
+     "instr": [
+      "Look at the following statements (Questions 31–35) and the list of people below.",
+      "Match each statement with the correct person, **A**, **B** or **C**.",
+      "**NB** You may use any letter more than once."
+     ],
+     "boxTitle": "List of People",
+     "options": {
+      "A": "Helen Marsh",
+      "B": "Daniel Okafor",
+      "C": "Anna Berger"
+     },
+     "items": [
+      {
+       "n": 31,
+       "t": "Articles that describe responses to problems hold readers’ attention for longer."
+      },
+      {
+       "n": 32,
+       "t": "Bad news is upsetting mainly because people feel unable to change the situation."
+      },
+      {
+       "n": 33,
+       "t": "Journalists are not deliberately trying to deceive the public."
+      },
+      {
+       "n": 34,
+       "t": "Doing something practical can reduce the negative feelings caused by the news."
+      },
+      {
+       "n": 35,
+       "t": "Positive stories may lose readers’ trust if they seem like advertising."
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "from": 36,
+     "to": 40,
+     "head": "Questions 36–40",
+     "instr": [
+      "Do the following statements agree with the claims of the writer in Reading Passage 3?"
+     ],
+     "labels": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "legend": [
+      [
+       "YES",
+       "if the statement agrees with the claims of the writer"
+      ],
+      [
+       "NO",
+       "if the statement contradicts the claims of the writer"
+      ],
+      [
+       "NOT GIVEN",
+       "if it is impossible to say what the writer thinks about this"
+      ]
+     ],
+     "items": [
+      {
+       "n": 36,
+       "t": "There is no need to read about distant disasters in the middle of the night."
+      },
+      {
+       "n": 37,
+       "t": "The majority of news providers have adopted solutions journalism."
+      },
+      {
+       "n": 38,
+       "t": "It is best to keep track of every new development in the news."
+      },
+      {
+       "n": 39,
+       "t": "Those who ignore the news find it harder to spot stories that are untrue."
+      },
+      {
+       "n": 40,
+       "t": "Turning off phone notifications is the most effective way to reduce anxiety about the news."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
