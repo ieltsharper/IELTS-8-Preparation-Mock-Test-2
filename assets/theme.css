@@ -170,6 +170,9 @@ h1 {
   content: '→';
   color: var(--heading);
   font-weight: 700;
+  font-size: 2rem;
+  line-height: 1;
+  flex: none;
 }
 
 .menu-list a:hover {

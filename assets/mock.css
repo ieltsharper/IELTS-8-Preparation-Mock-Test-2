@@ -225,3 +225,13 @@ body.teacher .pg-count { display: none; }
 .q.short p + p { margin: 0 0 14px; }
 .plan-fig { margin: 0 0 14px; }
 .plan-img { display: block; max-width: 100%; height: auto; margin: 0 auto; background: #fff; border-radius: 6px; }
+
+/* Status and arrow sit in fixed columns, so they line up from one row to the next. */
+.mock-menu a { display: grid; grid-template-columns: minmax(0, 1fr) 12rem 2.25rem; column-gap: 16px; }
+.mock-menu .state { white-space: normal; text-align: center; }
+.mock-menu a::after { justify-self: end; }
+@media (max-width: 599px) {
+  .mock-menu a { grid-template-columns: minmax(0, 1fr) 2.25rem; row-gap: 6px; }
+  .mock-menu .state { grid-column: 1; grid-row: 2; text-align: left; }
+  .mock-menu a::after { grid-column: 2; grid-row: 1 / span 2; }
+}
