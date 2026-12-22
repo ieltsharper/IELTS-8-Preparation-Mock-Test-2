@@ -1,6 +1,5 @@
 /* IELTS 8 Preparation Mock Test 2: test mode.
- * Home page: name gate. Test page: Reading (60-minute timer). Listening is added later: put it in SECTIONS
- * (the Listening code below is ready for it).
+ * Home page: name gate. Test pages: Listening (four recordings, played once) and Reading (60-minute timer).
  * The answer key is not on this site: the answers are sent to the portal, which marks them. The score and
  * the key are shown to students only after the teacher releases them on the portal.
  * Leaving the page (other tab, window or app) is counted; the third time submits the test automatically. */
@@ -8,7 +7,7 @@
   'use strict';
 
   var TEST = 'ielts8-prep-mock-2';
-  var SECTIONS = ['reading'];
+  var SECTIONS = ['listening', 'reading'];
   var API_URL = 'https://script.google.com/macros/s/AKfycbwKm1zvqca2-WO20f49M4mNW2qn9Aq4uxJZ3_bnQrErWPL5TN4jHycXZUQBDJ1W7wWg/exec';
   var NAME_KEY = 'ih-reading:name';
   var MAX_LEAVES = 3;

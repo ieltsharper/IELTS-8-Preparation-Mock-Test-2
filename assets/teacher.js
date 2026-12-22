@@ -1,4 +1,4 @@
-/* IELTS 8 Preparation Mock Test 2: Teacher mode (Reading now; the Listening code is ready for later).
+/* IELTS 8 Preparation Mock Test 2: Teacher mode (Listening and Reading).
  * For the teacher going over the answers in class. Listening: free play, pause, rewind and part choice.
  * Reading: all three passages, no timer. Nothing is saved or sent.
  * The page opens only for a signed-in teacher or admin of the portal. */

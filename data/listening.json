@@ -1,0 +1,223 @@
+{
+  "parts": [
+    {
+      "n": 1,
+      "audio": "audio/part1.mp3",
+      "groups": [
+        {
+          "type": "form",
+          "from": 1,
+          "to": 6,
+          "head": "Questions 1–6",
+          "instr": ["Complete the form below.", "Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer."],
+          "title": "Greenway Catering – Order form",
+          "rows": [
+            ["Customer name:", "Mark [[1]]"],
+            ["Delivery address:", "Unit 5, [[2]] Business Park"],
+            ["Date of party:", "Friday [[3]] March"],
+            ["Number of guests:", "[[4]]"],
+            ["Delivery time:", "[[5]]"],
+            ["Payment:", "by [[6]]"]
+          ]
+        },
+        {
+          "type": "box",
+          "from": 7,
+          "to": 10,
+          "head": "Questions 7–10",
+          "instr": ["What does the woman say about each dish?", "Choose **FOUR** answers from the box and select the correct letter, **A–F**, for Questions 7–10."],
+          "boxTitle": "Comments",
+          "options": {
+            "A": "It contains nuts.",
+            "B": "It needs to be heated.",
+            "C": "It is ordered most often.",
+            "D": "It is suitable for vegans.",
+            "E": "It must be ordered three days in advance.",
+            "F": "It is only available in summer."
+          },
+          "items": [
+            { "n": 7, "t": "mini pizzas" },
+            { "n": 8, "t": "chicken skewers" },
+            { "n": 9, "t": "vegetable spring rolls" },
+            { "n": 10, "t": "fruit tart" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "audio": "audio/part2.mp3",
+      "groups": [
+        {
+          "type": "mcq",
+          "from": 11,
+          "to": 14,
+          "head": "Questions 11–14",
+          "instr": ["Choose the correct letter, **A, B** or **C**."],
+          "items": [
+            {
+              "n": 11,
+              "q": "Why did the Green Streets scheme begin?",
+              "options": {
+                "A": "Residents complained about traffic.",
+                "B": "A study found the area had very few trees.",
+                "C": "The council was given money by the government."
+              }
+            },
+            {
+              "n": 12,
+              "q": "How many trees have been planted so far?",
+              "options": { "A": "400", "B": "600", "C": "1,000" }
+            },
+            {
+              "n": 13,
+              "q": "What does the speaker say about the street gardens?",
+              "options": {
+                "A": "Local people take care of them.",
+                "B": "The council pays for all the plants.",
+                "C": "They have been created next to schools."
+              }
+            },
+            {
+              "n": 14,
+              "q": "What should residents who want a tree outside their home do first?",
+              "options": {
+                "A": "phone the council",
+                "B": "fill in a form online",
+                "C": "talk to their neighbours"
+              }
+            }
+          ]
+        },
+        {
+          "type": "sentences",
+          "from": 15,
+          "to": 20,
+          "head": "Questions 15–20",
+          "instr": ["Complete the sentences below.", "Write **ONE WORD AND/OR A NUMBER** for each answer."],
+          "items": [
+            { "t": "The tree-planting day on Saturday will begin outside the [[15]] ." },
+            { "t": "Volunteers are asked to bring their own [[16]] ." },
+            { "t": "Children can enter a [[17]] competition." },
+            { "t": "Trees may reduce summer temperatures in the streets by up to [[18]] degrees." },
+            { "t": "A public meeting about the scheme will be held on [[19]] evening." },
+            { "t": "Details of future events will appear in the council’s [[20]] ." }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "audio": "audio/part3.mp3",
+      "groups": [
+        {
+          "type": "short",
+          "from": 21,
+          "to": 25,
+          "head": "Questions 21–25",
+          "instr": ["Answer the questions below.", "Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer."],
+          "items": [
+            { "n": 21, "t": "Where did most students in the survey say they get their news?" },
+            { "n": 22, "t": "How many complete answers did Lucy and Ben receive?" },
+            { "n": 23, "t": "Which news source did students say they trusted most?" },
+            { "n": 24, "t": "What will Ben make to present the findings?" },
+            { "n": 25, "t": "Who are Lucy and Ben going to interview next?" }
+          ]
+        },
+        {
+          "type": "multi",
+          "from": 26,
+          "to": 27,
+          "head": "Questions 26 and 27",
+          "instr": ["Choose **TWO** letters, **A–E**."],
+          "prompt": "Which TWO problems did Lucy and Ben have with their survey?",
+          "options": {
+            "A": "Some of the questions were unclear.",
+            "B": "Not enough male students took part.",
+            "C": "The online form stopped working.",
+            "D": "It took too long to complete.",
+            "E": "Few science students replied."
+          }
+        },
+        {
+          "type": "mcq",
+          "from": 28,
+          "to": 30,
+          "head": "Questions 28–30",
+          "instr": ["Choose the correct letter, **A, B** or **C**."],
+          "items": [
+            {
+              "n": 28,
+              "q": "According to the tutor, the strongest part of the project is",
+              "options": {
+                "A": "the review of earlier studies.",
+                "B": "the way the data was analysed.",
+                "C": "the choice of topic."
+              }
+            },
+            {
+              "n": 29,
+              "q": "Lucy and Ben agree that their report should also",
+              "options": {
+                "A": "suggest ways to improve student news.",
+                "B": "include the views of older people.",
+                "C": "compare students in two different countries."
+              }
+            },
+            {
+              "n": 30,
+              "q": "The final report must be submitted",
+              "options": {
+                "A": "by email to the tutor.",
+                "B": "in printed form at the office.",
+                "C": "through the university website."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "audio": "audio/part4.mp3",
+      "groups": [
+        {
+          "type": "sentences",
+          "from": 31,
+          "to": 35,
+          "head": "Questions 31–35",
+          "instr": ["Label the diagram below.", "Write **ONE WORD ONLY** for each answer."],
+          "title": "The early telephone – how it worked",
+          "img": "img/telephone.png",
+          "imgAlt": "Diagram of an early telephone. A speaker's voice reaches a transmitter (31), next to a part (32) wrapped in coils (33). A wire runs through item 34 along the telephone line to a receiver, where the listener hears through part 35.",
+          "items": [
+            { "t": "the speaker’s voice makes a thin metal [[31]] vibrate" },
+            { "t": "this moves near a [[32]]" },
+            { "t": "a coil of copper [[33]]" },
+            { "t": "a [[34]] supplies electricity" },
+            { "t": "at the other end, the listener hears the sound through the [[35]]" }
+          ]
+        },
+        {
+          "type": "notes",
+          "from": 36,
+          "to": 40,
+          "head": "Questions 36–40",
+          "instr": ["Complete the notes below.", "Write **ONE WORD ONLY** for each answer."],
+          "lines": [
+            { "k": "title", "t": "The early telephone – history" },
+            { "k": "h", "t": "The first telephone exchanges" },
+            { "k": "b", "t": "the first exchange opened in 1878 in the USA" },
+            { "k": "b", "t": "the first operators were teenage boys, but they were replaced by women because the boys were often [[36]]" },
+            { "k": "h", "t": "Early users" },
+            { "k": "b", "t": "at first, telephones were mainly used by [[37]]" },
+            { "k": "b", "t": "Bell suggested answering the phone with the word [[38]]" },
+            { "k": "h", "t": "Effects on daily life" },
+            { "k": "b", "t": "people could order goods from shops, which changed the way they did their [[39]]" },
+            { "k": "b", "t": "today, mobile phones are used more often for sending [[40]] than for making calls" }
+          ]
+        }
+      ]
+    }
+  ]
+}

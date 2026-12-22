@@ -216,3 +216,12 @@ body.teacher .pg-count { display: none; }
 .flow li { position: relative; border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; line-height: 2.1; text-align: center; }
 .flow li + li { margin-top: 28px; }
 .flow li + li::before { content: '▼'; position: absolute; top: -26px; left: 50%; transform: translateX(-50%); color: var(--muted); font-size: 0.8rem; line-height: 24px; }
+
+/* ---- Listening: order form and short-answer questions ---- */
+.form-table { width: 100%; border-collapse: collapse; }
+.form-table th, .form-table td { border: 1px solid var(--line); padding: 6px 12px; text-align: left; line-height: 2.1; }
+.form-table th { font-weight: 600; width: 38%; }
+.q.short .stem { margin: 0 0 4px; }
+.q.short p + p { margin: 0 0 14px; }
+.plan-fig { margin: 0 0 14px; }
+.plan-img { display: block; max-width: 100%; height: auto; margin: 0 auto; background: #fff; border-radius: 6px; }
