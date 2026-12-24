@@ -235,3 +235,16 @@ body.teacher .pg-count { display: none; }
   .mock-menu .state { grid-column: 1; grid-row: 2; text-align: left; }
   .mock-menu a::after { grid-column: 2; grid-row: 1 / span 2; }
 }
+
+/* Map or diagram on the left, its answer boxes on the right. */
+@media (min-width: 900px) {
+  .q-group:has(> .plan-fig) { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 1fr); column-gap: 20px; align-items: start; }
+  .q-group:has(> .plan-fig) > * { grid-column: 1 / -1; }
+  .q-group:has(> .plan-fig) > .plan-fig,
+  .q-group:has(> .plan-fig) > .plan-fig ~ * { position: sticky; top: 8px; margin-top: 0; margin-bottom: 0; }
+  .q-group:has(> .plan-fig) > .plan-fig { grid-column: 1; }
+  .q-group:has(> .plan-fig) > .plan-fig ~ * { grid-column: 2; }
+  .q-group:has(> .plan-fig) > .plan-fig > .plan-img { max-width: 100%; max-height: max(480px, calc(100vh - 250px)); }
+  .q-group:has(> .plan-fig) > .plan-fig > .plan-img[src*="led-diagrams"] { max-height: max(600px, calc(100vh - 230px)); }
+  .q-group:has(> .plan-fig) .diagram-gaps { grid-template-columns: minmax(0, 1fr); }
+}
